@@ -1,0 +1,93 @@
+[
+  {
+    "id": "g1",
+    "type": "image",
+    "category": "villa",
+    "operation": "vente",
+    "title": "Villa moderne avec piscine",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?q=80&w=1200&auto=format&fit=crop",
+    "size": "wide"
+  },
+  {
+    "id": "g2",
+    "type": "image",
+    "category": "appartement",
+    "operation": "location",
+    "title": "Appartement au design contemporain",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=900&auto=format&fit=crop",
+    "size": "tall"
+  },
+  {
+    "id": "g3",
+    "type": "image",
+    "category": "villa",
+    "operation": "location",
+    "title": "Villa de standing, façade principale",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=900&auto=format&fit=crop",
+    "size": "normal"
+  },
+  {
+    "id": "g4",
+    "type": "video",
+    "category": "villa",
+    "operation": "vente",
+    "title": "Visite vidéo — Villa de prestige (démo)",
+    "location": "Lomé",
+    "thumbnail": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?q=80&w=900&auto=format&fit=crop",
+    "src": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "size": "normal"
+  },
+  {
+    "id": "g5",
+    "type": "image",
+    "category": "immeuble",
+    "operation": "vente",
+    "title": "Immeuble résidentiel",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop&flip=h",
+    "size": "normal"
+  },
+  {
+    "id": "g6",
+    "type": "image",
+    "category": "terrain",
+    "operation": "vente",
+    "title": "Parcelle viabilisée",
+    "location": "Grand Lomé",
+    "src": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1200&auto=format&fit=crop&sat=-30",
+    "size": "wide"
+  },
+  {
+    "id": "g7",
+    "type": "image",
+    "category": "appartement",
+    "operation": "vente",
+    "title": "Appartement lumineux",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?q=80&w=900&auto=format&fit=crop&flip=h",
+    "size": "normal"
+  },
+  {
+    "id": "g8",
+    "type": "image",
+    "category": "villa",
+    "operation": "vente",
+    "title": "Villa avec jardin paysager",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=900&auto=format&fit=crop&flip=h",
+    "size": "normal"
+  },
+  {
+    "id": "g9",
+    "type": "image",
+    "category": "immeuble",
+    "operation": "location",
+    "title": "Immeuble de bureaux et commerces",
+    "location": "Lomé",
+    "src": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=900&auto=format&fit=crop&sat=-20",
+    "size": "normal"
+  }
+]

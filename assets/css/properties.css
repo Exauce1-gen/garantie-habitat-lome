@@ -1,0 +1,147 @@
+/* ==========================================================================
+   PROPERTIES.CSS
+   Section "Nos biens" : boutons de filtre (Vente/Location/Villa/...) et
+   grille de cartes générées dynamiquement depuis data/properties.json.
+   ========================================================================== */
+
+.properties {
+  background-color: var(--color-white);
+}
+
+.properties__filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: var(--space-xl);
+}
+
+.properties__filters .gallery-filter {
+  /* Réutilise le style des boutons de filtre de la galerie pour cohérence visuelle */
+}
+
+.properties__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-md);
+}
+
+.property-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.property-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.property-card__image-wrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.property-card__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.property-card:hover .property-card__image-wrap img {
+  transform: scale(1.08);
+}
+
+.property-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 0.35rem 0.8rem;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+}
+
+.property-card__badge--vente {
+  background-color: var(--color-navy);
+}
+
+.property-card__badge--location {
+  background-color: var(--color-gold-dark);
+}
+
+.property-card__body {
+  padding: var(--space-md);
+}
+
+.property-card__type {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-gold-dark);
+  margin-bottom: 0.3rem;
+}
+
+.property-card__title {
+  font-size: var(--fs-md);
+  margin-bottom: 0.4rem;
+  line-height: var(--lh-tight);
+}
+
+.property-card__location {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.property-card__location svg {
+  width: 14px;
+  height: 14px;
+  stroke: var(--color-gold-dark);
+  fill: none;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+.property-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+.property-card__price {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-md);
+  color: var(--color-navy);
+}
+
+.properties__cta {
+  text-align: center;
+  margin-top: var(--space-xl);
+}
+
+.properties__empty {
+  display: none;
+  text-align: center;
+  padding: var(--space-2xl) 0;
+  color: var(--color-text-muted);
+}
+
+.properties__empty.is-visible {
+  display: block;
+}
